@@ -9,7 +9,7 @@
 <meta property="og:title" content="オープニングスタッフ15名募集｜家系ラーメン 王道乃印 ゆず乃家（福山市）">
 <meta property="og:description" content="広島県初上陸の「王道乃印」が福山市緑町に。店長候補・正社員・アルバイト、オープニングスタッフ15名を募集しています。">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://yuzunoya.s-toru.com/images/gaikan_shomen.jpg">
+<meta property="og:image" content="https://yuzunoya.s-toru.com/images/gaikan_shomen_cg.jpg">
 <meta property="og:url" content="https://yuzunoya.s-toru.com/">
 <link rel="canonical" href="https://yuzunoya.s-toru.com/">
 <meta name="theme-color" content="#0e0c0b">
@@ -181,7 +181,7 @@ section{position:relative}
 
 /* ========== お店（完成イメージ） ========== */
 .mise{position:relative;min-height:88svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:var(--sumi)}
-.mise img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;z-index:-2;transform:scale(1.08);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.mise img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;z-index:-2;transform:scale(1.08);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
 .mise.in img{transform:scale(1)}
 .mise::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,12,11,.1) 30%,rgba(14,12,11,.9) 88%)}
 .mise .inner{width:100%;padding:0 20px 44px;max-width:1080px;margin:0 auto}
@@ -191,6 +191,14 @@ section{position:relative}
 .place-photo{margin-top:30px;position:relative}
 .place-photo img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 45%;border-radius:16px;box-shadow:0 24px 50px rgba(27,23,20,.25)}
 .place-photo .img-note{position:absolute;left:12px;bottom:12px;margin:0}
+/* 店内・厨房 */
+.naiso{background:var(--sumi-2)}
+.naiso .lead{margin-top:12px;color:var(--kinari-2);max-width:620px}
+.naiso-grid{display:grid;gap:14px;margin-top:30px}
+.naiso-grid figure{position:relative;margin:0}
+.naiso-grid img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;box-shadow:0 20px 44px rgba(0,0,0,.4)}
+.naiso-grid figcaption{position:absolute;left:12px;bottom:10px;font-size:12px;color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:2px 10px}
+@media (min-width:768px){.naiso-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.naiso-grid .wide{grid-column:1/-1}.naiso-grid .wide img{aspect-ratio:21/9}}
 
 /* ========== 最初の画面の給与 ========== */
 .pay-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:min(100%,440px);margin:12px auto 0}
@@ -478,12 +486,27 @@ footer p + p{margin-top:4px}
 
 <!-- ========== お店（完成イメージ） ========== -->
 <section class="mise rv" id="mise">
-  <img src="images/gaikan_shomen.jpg" alt="赤い看板に「王道乃印 ゆず乃家」、入口に白い暖簾がかかった店舗の外観（完成イメージ）" loading="lazy">
+  <img src="images/gaikan_shomen_cg.jpg" alt="黄色く光る看板に「王道乃印 ゆず乃家」、赤いひさしの下にガラス戸が並ぶ店舗の正面（完成イメージ）" loading="lazy">
   <div class="inner">
     <span class="kicker">OUR SHOP</span>
     <h2 class="h2">福山市緑町に、<br>この店ができます。</h2>
-    <p>赤い看板と、白い暖簾。2027年1〜2月の開店に向けて、ここで一緒に働く仲間を探しています。</p>
+    <p>光る看板と、赤いひさし。2027年1〜2月の開店に向けて、ここで一緒に働く仲間を探しています。</p>
     <span class="img-note">完成イメージ</span>
+  </div>
+</section>
+
+<!-- ========== 店内・厨房（完成イメージ） ========== -->
+<section class="naiso pad" id="naiso">
+  <div class="wrap">
+    <span class="kicker rv">INSIDE</span>
+    <h2 class="h2 rv d1">ここが、<br>あなたの職場です。</h2>
+    <p class="lead rv d1">カウンターとテーブル席の客席、そして広い厨房。開店したら、ここで一緒に働きます。</p>
+    <div class="naiso-grid">
+      <figure class="wide rv"><img src="images/tennai_cg.jpg" alt="赤いカウンターと丸いスツール、木の柱と吊り下げ照明がある店内（完成イメージ）" loading="lazy"><figcaption>店内</figcaption></figure>
+      <figure class="rv d1"><img src="images/tennai_table_cg.jpg" alt="壁沿いのベンチと赤いテーブル席（完成イメージ）" loading="lazy"><figcaption>テーブル席</figcaption></figure>
+      <figure class="rv d2"><img src="images/chubo_cg.jpg" alt="大きなフードの下にコンロと作業台が並ぶステンレスの厨房（完成イメージ）" loading="lazy"><figcaption>厨房</figcaption></figure>
+    </div>
+    <p class="team-cap rv">写真はすべて完成イメージです。実際のお店とは異なる場合があります</p>
   </div>
 </section>
 
@@ -624,7 +647,7 @@ footer p + p{margin-top:4px}
     <span class="kicker rv">OPENING &amp; ACCESS</span>
     <p class="open-big rv d1">2027.1–2<br>OPEN<small>開店日・営業時間は、決まり次第 X と Instagram でお知らせします</small></p>
     <figure class="place-photo rv">
-      <img src="images/gaikan_naname.jpg" alt="壁に「家系ラーメンはライスのおかずです」の看板がある、ゆず乃家の店舗の外観（完成イメージ）" loading="lazy">
+      <img src="images/gaikan_yoko_cg.jpg" alt="白い壁に「家系ラーメンはライスの『おかず』です。」と「王道乃印 ゆず乃家」の赤い看板がある、店舗の側面（完成イメージ）" loading="lazy">
       <figcaption class="img-note">完成イメージ</figcaption>
     </figure>
     <div class="place-grid">
